@@ -125,6 +125,7 @@ export interface PackageJSON {
   licenses?: DeprecatedLicense | DeprecatedLicense[]
   main?: string
   man?: string | string[]
+  module?: string
   name: string
   optionalDependencies?: Record<string, string>
   os?: string[]
